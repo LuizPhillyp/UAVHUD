@@ -1,0 +1,4 @@
+Generated MAVLink C library headers, from the user's supplied c_library_v2 checkout.
+Upstream: https://github.com/mavlink/c_library_v2
+Original checkout commit: c8ced729211dfb304db1bcdedc3a4dee2a482f3e
+Included dialects: common, standard, minimal (dependency closure).
